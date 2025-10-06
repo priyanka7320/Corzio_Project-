@@ -1,4 +1,4 @@
-# Corzio_Project- Working with NumPy Matrices (NHANES Dataset)
+# Corizo_Project- Working with NumPy Matrices (NHANES Dataset)
 
 This project explores **multidimensional data analysis** using NumPy, Pandas, and Matplotlib.  
 We work with body measurement data from the **National Health and Nutrition Examination Survey (NHANES)** to analyze and compare male and female participants across multiple anthropometric variables.
